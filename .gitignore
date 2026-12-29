@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/dist/
+backend/coverage/
+
+# Python virtual environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ai-services/.venv/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+ai-services/.env
+frontend/.env
+
+# Generated FAISS index & local agricultural PDFs
+ai-services/faiss_index/*
+!ai-services/faiss_index/.gitkeep
+ai-services/data/pdfs/*.pdf
+!ai-services/data/pdfs/.gitkeep
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
